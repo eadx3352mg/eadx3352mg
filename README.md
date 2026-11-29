@@ -14,10 +14,11 @@
 
 | 成果                                               | 类别       | 简介                                                         |
 | -------------------------------------------------- | ---------- | ------------------------------------------------------------ |
-| **[智慧火电数字化升级路径：数据治理与 AI 融合](./solutions/smart-thermal-power/README.md)** | 🏗️ 解决方案 | 面向火电行业 AI 应用与数据基础建设场景的高质量数据集建设方案 |
-| **[《数据资产管理体系与解决方案实战（架构师版）》](https://github.com/eadx3352mg/data-asset-management)** | 📚 知识整理 | 围绕数据资产管理、数据治理与解决方案实践形成的系统性整理     |
 | **[DevFlow / 自动化软件工程执行平台](./products/devflow/README.md)** | 🛠️ 工具 | 面向复杂软件产品研发的计划驱动式、多AI Agent协同的软件工程执行平台 |
 | **[知识工程工作台（KEW）](./products/kew/README.md)** | 🛠️ 工具 | 面向解决方案工程师的本地个人知识工程工具 |
+| **[GitHub Knowledge Collector / GitHub 知识资源采集工具](./products/github-knowledge-collector/README.md)** | 🛠️ 工具 | 面向个人知识工程的专业资料采集工具，实现 GitHub 知识资源检索、文档筛选、原始资料归档、AI 结构化知识提炼及 KEW 知识库对接，形成从知识发现到知识复用的完整处理流程。 |
+| **[智慧火电数字化升级路径：数据治理与 AI 融合](./solutions/smart-thermal-power/README.md)** | 🏗️ 解决方案 | 面向火电行业 AI 应用与数据基础建设场景的高质量数据集建设方案 |
+| **[《数据资产管理体系与解决方案实战（架构师版）》](https://github.com/eadx3352mg/data-asset-management)** | 📚 知识整理 | 围绕数据资产管理、数据治理与解决方案实践形成的系统性整理     |
 | **[BidRadar / 标讯雷达](https://github.com/eadx3352mg/BidRadar)**                            | 🛠️ 工具     | 面向招投标工作的多源公共标讯聚合、筛选、解析与结构化输出工具 |
 
 ---
@@ -92,6 +93,12 @@
 `原始资料 → 文档清洗 → 知识切片 → 向量化 → 检索索引 → 知识检索`
 
 > 项目详情：[知识工程工作台（KEW）](./products/kew/README.md)。
+
+### 📚 [GitHub Knowledge Collector / GitHub 知识资源采集工具](./products/github-knowledge-collector/README.md)
+
+面向个人知识工程的专业资料采集工具，实现 GitHub 知识资源检索、文档筛选、原始资料归档、AI 结构化知识提炼及 KEW 知识库对接，形成从知识发现到知识复用的完整处理流程。
+
+> 项目详情：[GitHub Knowledge Collector](./products/github-knowledge-collector/README.md)。
 
 ### 🔎 [BidRadar / 标讯雷达](https://github.com/eadx3352mg/BidRadar)
 
