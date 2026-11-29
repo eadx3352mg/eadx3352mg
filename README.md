@@ -79,8 +79,6 @@
 
 **核心设计：** `计划驱动` · `多Agent协同` · `独立代码评审` · `确定性质量门禁` · `工程化交付`
 
-**项目状态：** 阶段性开发完成。
-
 > 项目详情：[DevFlow](./products/devflow/README.md)。
 
 ### 🧠 [知识工程工作台（KEW）](./products/kew/README.md)
