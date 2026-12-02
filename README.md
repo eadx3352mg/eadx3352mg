@@ -25,6 +25,10 @@
 
 ## 📚 知识整理与实践总结
 
+### [解决方案架构方法论：从业务问题到工程落地](./methodology/solution-architecture/README.md)
+
+以业务价值、技术合理性和工程可实施性为核心，构建从需求洞察、建设基础评估、建设策略选择到架构决策与价值验证的解决方案设计方法，并提供配套实践工具。
+
 ### [《数据资产管理体系与解决方案实战（架构师版）》](https://github.com/eadx3352mg/data-asset-management)
 
 围绕数据资产管理、数据治理以及相关解决方案实践进行系统整理，重点关注从基本概念、管理体系到解决方案设计和项目实践之间的衔接。
@@ -99,6 +103,14 @@
 面向个人知识工程的专业资料采集工具，实现 GitHub 知识资源检索、文档筛选、原始资料归档、AI 结构化知识提炼及 KEW 知识库对接，形成从知识发现到知识复用的完整处理流程。
 
 > 项目详情：[GitHub Knowledge Collector](./products/github-knowledge-collector/README.md)。
+
+### 🖼️ [XHS-Operator / 品牌矩阵智能图文生产工作台](./products/xhs-operator/README.md)
+
+面向多品牌内容运营场景，融合AI图片理解、文案生成、智能配图、批量生产、人工审核与成品交付，实现从创作主题到可分发图文成品的完整业务闭环。
+
+**项目状态：** V1.0.3 已上线，业务试运行。
+
+> 项目详情：[XHS-Operator](./products/xhs-operator/README.md)。
 
 ### 🔎 [BidRadar / 标讯雷达](https://github.com/eadx3352mg/BidRadar)
 
